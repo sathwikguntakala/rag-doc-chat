@@ -1,0 +1,22 @@
+[
+  {"q": "What is the difference between regression and classification?", "source": "ml_handbook.pdf", "page": 1},
+  {"q": "Why do we keep a separate test set that the model never sees during training?", "source": "ml_handbook.pdf", "page": 1},
+  {"q": "What is data leakage and why is it dangerous?", "source": "ml_handbook.pdf", "page": 1},
+  {"q": "How does L1 regularization differ from L2 regularization?", "source": "ml_handbook.pdf", "page": 2},
+  {"q": "What does early stopping do to prevent overfitting?", "source": "ml_handbook.pdf", "page": 2},
+  {"q": "What is k-fold cross-validation used for?", "source": "ml_handbook.pdf", "page": 2},
+  {"q": "A model scores far better on training data than on validation data. What is this problem called?", "source": "ml_handbook.pdf", "page": 2},
+  {"q": "What does the ReLU activation function do?", "source": "ml_handbook.pdf", "page": 3},
+  {"q": "How do neural networks work out the gradient for every weight?", "source": "ml_handbook.pdf", "page": 3},
+  {"q": "What happens if the learning rate is set too high?", "source": "ml_handbook.pdf", "page": 3},
+  {"q": "Why can accuracy be misleading on an imbalanced dataset?", "source": "ml_handbook.pdf", "page": 4},
+  {"q": "How is the F1 score calculated?", "source": "ml_handbook.pdf", "page": 4},
+  {"q": "What does a confusion matrix show?", "source": "ml_handbook.pdf", "page": 4},
+  {"q": "How does self-attention let a transformer relate words in a sentence?", "source": "ml_handbook.pdf", "page": 5},
+  {"q": "How do we measure similarity between two embedding vectors?", "source": "ml_handbook.pdf", "page": 5},
+  {"q": "Why do transformers need information about word order?", "source": "ml_handbook.pdf", "page": 5},
+  {"q": "What is data drift and how should it be monitored?", "source": "ml_handbook.pdf", "page": 6},
+  {"q": "Why package a model in a Docker container?", "source": "ml_handbook.pdf", "page": 6},
+  {"q": "What is the purpose of an A/B test when releasing a new model?", "source": "ml_handbook.pdf", "page": 6},
+  {"q": "What does a model registry store?", "source": "ml_handbook.pdf", "page": 6}
+]

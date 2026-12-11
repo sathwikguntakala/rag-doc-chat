@@ -1,0 +1,7 @@
+streamlit>=1.36
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+pypdf>=4.0
+numpy>=1.26
+scikit-learn>=1.4
+requests>=2.31

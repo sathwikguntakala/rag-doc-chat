@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.rag_index/
+.pytest_cache/
+.streamlit/secrets.toml
